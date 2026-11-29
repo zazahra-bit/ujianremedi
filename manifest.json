@@ -1,0 +1,14 @@
+{
+  "name": "Ujian Matematika XII-8",
+  "short_name": "Ujian Mat",
+  "description": "Ujian matematika kelas XII-8",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7FA",
+  "theme_color": "#E0457B",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
